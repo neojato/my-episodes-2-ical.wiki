@@ -14,7 +14,7 @@ When you first add the gadget to your Google Calendar you see the log in form as
 
 ![](https://my-episodes-2-ical.googlecode.com/svn/wiki/images/0.8.4/screenshot6.png)
 
-*8* Your MD5 password is NOT your normal password. To find your MD5 password, return to MyEpisodes.com. Log in and go to the [Control Panel](http://www.myepisodes.com/cp.php MyEpisodes.com). Copy your MD5 hashed password and paste it into the form.
+** Your MD5 password is NOT your normal password. To find your MD5 password, return to MyEpisodes.com. Log in and go to the [Control Panel](http://www.myepisodes.com/cp.php MyEpisodes.com). Copy your MD5 hashed password and paste it into the form.
 
 ***
 
