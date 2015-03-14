@@ -14,6 +14,8 @@
     * Better ability to see how gadget is being used
   * Gadget Auto-Refresh
     * For when Google Calendar tab is left open over night
+
 ***
+
 ## Previous Versions
 (coming soon)
